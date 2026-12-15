@@ -1,2 +1,2 @@
 # reaper-client
-My personal Minecraft Java Client.
+Minecraft Java launcher. Made for personal use.
